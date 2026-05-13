@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pagina estudantil - Samuel</title>
+
+    <link rel="icon" type="image/png" href="Ufu_logo.png">
+    <link rel="stylesheet" href="estilo.css">
+    <script src="perfil.js" defer></script>
+</head>
+
+<body>
+
+    <header class="perfil-hero" id="topo">
+
+        <h1>Samuel Mendes De Lima</h1>
+
+        <nav class="perfil-hero__nav">
+            <a href="#sobre">Sobre</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+    </header>
+
+    <main class="perfil-main">
+
+        <section class="cartao" id="sobre">
+
+            <h2>Sobre mim</h2>
+
+            <p>
+                Estou fazendo o curso Jornada Frontend: Do zero ao avançado.
+            </p>
+
+            <img
+                src="Fotominha.jpeg"
+                alt="Minha foto"
+                width="200"
+                height="250"
+                class="perfil-foto"
+            >
+
+        </section>
+
+        <section class="cartao" id="habilidades">
+
+            <h2>Habilidades</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Linguagem C</li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <footer class="perfil-rodape" id="contato">
+
+        <h2>Contatos</h2>
+
+        <table>
+
+            <caption>Onde me encontrar</caption>
+
+            <thead>
+                <tr>
+                    <th>Rede</th>
+                    <th>Link</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>GitHub</td>
+                    <td>
+                        <a href="https://github.com/SamuelMendesdeLima">GitHub</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>LinkedIn</td>
+                    <td>
+                        <a href="https://www.linkedin.com/in/samuel-mendes-2b2b04377/">LinkedIn</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Discord</td>
+                    <td>
+                        <a href="https://discord.com/channels/@me">Discord</a>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+        <p class="perfil-rodape__extras" id="msg-visita"></p>
+
+        <p class="perfil-rodape__copy">
+            © <span id="rodape-ano"></span> Samuel Mendes De Lima
+        </p>
+
+    </footer>
+
+    <button
+        type="button"
+        id="btn-voltar-topo"
+        class="btn-voltar-topo escondendo">
+        ↑
+    </button>
+
+</body>
+</html>
